@@ -28,7 +28,7 @@ Arm / disarm and cross-check, passenger signs, lavatory calls, smoke, evacuation
 TUTORIAL
 See every function in action
 A full walk-through of the panel, page by page: lighting, audio and PRAM, doors and slides, water/waste, smoke and evacuation.
-Watch on YouTube → (https://www.youtube.com/watch?v=0W5akZnpBKQ)
+Watch on YouTube → (https://www.youtube.com/watch?v=e8sobkysJ18)
 Note: PRAM (pre-recorded announcements and boarding music) is an airline option. Not every A320 has it. Without PRAM, the cabin crew make all announcements with the handset, and there is no boarding music from the FAP.
 User Manual (PDF)
 52 pages: every page, key and hard key explained with screenshots, plus step-by-step training drills and troubleshooting. DOWNLOAD PDF (https://oiaero.com/A320_FAP_User_Manual.pdf)
