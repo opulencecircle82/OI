@@ -137,7 +137,7 @@ FAULTS lets the instructor fail a system: FM1 or FM2 (single FMGC, PLEASE WAIT a
 TUTORIAL
 A complete flight, cold and dark to shutdown
 A complete flight, Manila to Cebu: cold and dark, batteries, ground power, ADIRS and APU, INIT A, IRS INIT and the IRS check, departure and arrival, INIT B and PERF, engine start, take-off, weather radar, descent preparation, the approach phase, a go-around and a second approach, landing, the CFDS report and the shutdown.
-Watch on YouTube → (https://www.youtube.com/watch?v=n6q5uzvrrME)
+Watch on YouTube → (https://www.youtube.com/watch?v=0wwx0oEhFCA)
 Instructor Guide (PDF)
 45 pages for the instructor: classroom set-up, knobs and switches, license codes, quick reference, twelve lesson plans with answer keys (including cold and dark to shutdown, departure and arrival procedures, system faults, CFDS / CIDS tests, and the approach, go-around and diversion), and an assessment checklist. DOWNLOAD PDF (https://oiaero.com/A320_MCDU_Trainer_Instructor_Guide.pdf)
 Feature Sources & A320 Conformance (PDF)
