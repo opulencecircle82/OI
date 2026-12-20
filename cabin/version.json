@@ -1,15 +1,16 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "notes": [
-    "After reinstalling on a licensed device, the license comes back by itself (no trial)",
-    "Free 14-day trial on new installs (no code needed)"
+    "Subtitles (CC) in all eight languages on films with dialogue",
+    "Tap CC in the film player to turn subtitles on or off",
+    "Pictures of every part in the system diagram: point at a part or tap it to see what it does"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/cabin-v1.5/Cabin_Entertainment_v1.5.apk",
-    "name": "Cabin_Entertainment_v1.5.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/cabin-v1.6/Cabin_Entertainment_v1.6.apk",
+    "name": "Cabin_Entertainment_v1.6.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/cabin-v1.5/Cabin_Entertainment_Setup_v1.5.exe",
-    "name": "Cabin_Entertainment_Setup_v1.5.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/cabin-v1.6/Cabin_Entertainment_Setup_v1.6.exe",
+    "name": "Cabin_Entertainment_Setup_v1.6.exe"
   }
 }
