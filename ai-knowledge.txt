@@ -1,24 +1,104 @@
-=== PAGE: Home (https://oiaero.com) ===
-OI Aviation · Aviation training software and simulators
-Aviation training software
-and simulators
-Realistic A320 trainers for aviation schools and students: practise on A320 panels and cabins on a tablet or PC, at school or at home. Every app starts with a free 14-day trial : no code needed.
-CABIN CREW · CIDS · FAP FREE 14-DAY TRIAL A320 FAP Simulator A full replica of the A320 Flight Attendant Panel: cabin lighting, doors and slides, PRAM announcements, water/waste, lavatory smoke and evacuation signalling. v4.4 · Android tablet · Windows PC OPEN · DOWNLOAD → (https://oiaero.com/fap/) PILOTS · MCDU · ND · WXR FREE 14-DAY TRIAL A320 MCDU Trainer Program the A320 MCDU, follow the flight on the Navigation Display and learn to read the weather radar, then fly the route. v2.3 · Android tablet or phone · Windows PC OPEN · DOWNLOAD → (https://oiaero.com/mcdu/) SEATBACK · FILMS · MUSIC · MOVING MAP FREE 14-DAY TRIAL Cabin Entertainment A seatback entertainment system on a tablet or PC: a welcome screen in eight languages, films and series, a 25-song music library and a live moving map, all offline. v1.5 · Android tablet or phone · Windows PC OPEN · DOWNLOAD → (https://oiaero.com/cabin/) CABIN CREW · EMERGENCY EQUIPMENT FREE 14-DAY TRIAL A320 Cabin Safety Where the emergency equipment is stowed in an A320 cabin, on a top view built from the Airbus figures, with a practice quiz and a drag-and-drop exam. v1.3 · Android tablet or phone · Windows PC OPEN · DOWNLOAD → (https://oiaero.com/safety/)
+=== PAGE: Home (https://oiaero.com/) ===
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
+OI
+OI AVIATION
+Airline Crews Cannot Be Replaced by AI
+AI can write reports and answer questions, but it cannot program an MCDU before departure, run a cabin from the FAP or open a door in an emergency. Airlines will always need pilots and cabin crew whose hands already know the A320, and that skill comes only from practice.
+Interactive MCDU, FAP, Cabin Safety and seatback entertainment apps built for aviation academies, flight schools and cabin crew programs. They run offline on Windows and Android, with one simple monthly or yearly price per device: no per-student fees.
+START FREE 14-DAY TRIALSEE PLANS & PRICING (https://oiaero.com/plans/)
+✓ Simple per-device plansMonthly or yearly per device, with support and updates included.
+✓ Offline, classroom readyActivate once, then train anywhere without internet.
+✓ Volume & suite discountsSave on 10+ devices and on all four apps together.
+CABIN CREW · CIDS · FAP
+FREE 14-DAY TRIAL
+A320 FAP Simulator
+A full replica of the A320 Flight Attendant Panel: cabin lighting, doors and slides, PRAM announcements, water/waste, lavatory smoke and evacuation signalling.
+v4.4 · Android tablet · Windows PCOPEN · DOWNLOAD →
+(https://oiaero.com/fap/)
+PILOTS · MCDU · ND · WXR
+FREE 14-DAY TRIAL
+A320 MCDU Trainer
+Program the A320 MCDU, follow the flight on the Navigation Display and learn to read the weather radar, then fly the route.
+v2.3 · Android tablet or phone · Windows PCOPEN · DOWNLOAD →
+(https://oiaero.com/mcdu/)
+SEATBACK · FILMS · MUSIC · MOVING MAP
+FREE 14-DAY TRIAL
+Cabin Entertainment
+A seatback entertainment system on a tablet or PC: a welcome screen in eight languages, films and series, a 25-song music library and a live moving map, all offline.
+v1.6 · Android tablet or phone · Windows PCOPEN · DOWNLOAD →
+(https://oiaero.com/cabin/)
+CABIN CREW · EMERGENCY EQUIPMENT
+FREE 14-DAY TRIAL
+A320 Cabin Safety
+Where the emergency equipment is stowed in an A320 cabin, on a top view built from the Airbus figures, with a practice quiz and a drag-and-drop exam.
+v1.3 · Android tablet or phone · Windows PCOPEN · DOWNLOAD →
+(https://oiaero.com/safety/)
+BUILT FOR SCHOOLS
+Who it is for
+FLIGHT TRAINING ORGANIZATIONS
+Save simulator time before students enter the cockpit
+Drill MCDU work at scale: cadets practise flight plan initialization, departures and arrivals, performance data and system faults on classroom PCs or tablets before your FTD or full flight simulator.
+Repeat procedures as often as needed: students build the routine at their own pace, without spending simulator time on basic data-entry mistakes.
+CABIN CREW & AVIATION ACADEMIES
+Hands-on cabin systems for every student in the room
+FAP, safety equipment and seatback screens: practise Forward Attendant Panel controls, where the emergency equipment is stowed, and a seatback entertainment system across a whole lab.
+No queue at a single mock-up: instead of 30 students around one physical trainer, every student gets screen time during class.
+SCHOOL DIRECTORS & IT
+Built for classroom networks and predictable budgets
+Predictable per-device price: one fixed monthly or yearly price per device, no per-student fees, and nothing is charged automatically: you pay each billing statement by PayPal.
+Works offline: after a one-time internet activation, all four apps run offline: good for exam rooms, closed campus networks and weak Wi-Fi.
+Device replacement: replacing a broken tablet or upgrading lab PCs? We move your licenses to the new devices at no extra cost.
+NEW · SCHOOL PORTAL
+One online portal for your school
+Licensed schools get their own private portal. Each school only sees its own instructors, students and license codes.
+AVAILABLE NOW
+School & instructor accounts
+OI Aviation sets up a school account for each licensed school. The school then creates an account for every instructor, and can reset passwords or turn an account off at any time.
+AVAILABLE NOW
+Student lists
+Instructors paste their class list, one name per line, and tick which students are qualified to sit a quiz or exam. Duplicate and blank lines are skipped.
+COMING NEXT
+Quizzes & exams in every app
+Instructors build a quiz or exam from an OI Aviation question bank for each app and send it to their school's devices. Students pick their name, answer in the app, and the score goes straight to the instructor.
+FAQ
+School licensing & technical questions
+How does school licensing work? Are there yearly fees?+
+Each Windows PC or Android tablet gets its own license code on a monthly or yearly plan, priced per device with support and updates included. There are no seat limits and no per-student charges: any number of students can use the app on that device. You pay each billing statement by PayPal, and nothing is charged automatically. Schools that prefer a one-time license can ask for a custom quotation.
+What discounts are there for aviation schools and training centers?+
+Plans get 5% off from 10 devices, 10% from 20 and 15% from 50. Yearly billing gives two months free, and the OI A320 Suite (A320 MCDU Trainer, A320 FAP Simulator, A320 Cabin Safety and Cabin Entertainment together) costs less than the four apps on their own. For more than 100 devices we send a custom quotation.
+Can we test the apps in our classrooms before buying?+
+Yes. Every new install starts a free 14-day trial with every function: no payment, no code and no sales call. Instructors and IT staff can install the apps on lab devices and try them in class (an internet connection is needed once to start the trial).
+Do the apps need internet during classes or exams?+
+No. Internet (normal HTTPS, port 443) is needed once to activate a license. After that the apps work fully offline, so a lesson or exam never depends on the connection. When a device is online, the app checks for a new version and that its license is active.
+What if a school tablet breaks or we upgrade our computer lab?+
+Licenses are not lost with old hardware. Email support@oiaero.com when you replace or upgrade a device, and we move the license code to the new one at no charge.
+Are updates included?+
+Yes. Updates of a licensed app are free: bug fixes, improvements and new functions.
+How fast can we get a quotation and set up our lab?+
+Send your number of devices and the apps you need through the quotation form or to info@oiaero.com. We usually send a formal quotation within one working day. On a plan, you receive your license codes by email after the first payment, ready to enter in each app.
+Are the apps certified for real aircraft operations?+
+No. OI Aviation apps are ground training and familiarization aids for practising standard A320 procedures. They are not approved training devices and must not be used for real flight or cabin operations.
+The full rules are in our License & Terms (https://oiaero.com/terms/).
 CONTACT US
 Orders, quotations or help with an app?
 Please tell us your school or name, the app, and your device (Android or Windows).
-BUSINESS & ORDERS Quotations and prices, license codes for your school or company, invoices and partnerships. ✉ EMAIL US info@oiaero.com APP SUPPORT Installing the apps, activating a license code, moving a license to a new device, and any problem with an app. ✉ EMAIL SUPPORT support@oiaero.com
-Need prices for your school? Tell us the apps and the number of devices, and we email you a quotation. REQUEST A QUOTATION (https://oiaero.com/quote/) © OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+BUSINESS & ORDERSQuotations and prices, license codes for your school or company, invoices and partnerships.✉ EMAIL USinfo@oiaero.comAPP SUPPORTInstalling the apps, activating a license code, moving a license to a new device, and any problem with an app.✉ EMAIL SUPPORTsupport@oiaero.com
+Prices per device are on our plans page. More than 100 devices or a custom setup? Tell us the apps and the number of devices, and we email you a quotation.SEE PLANS (https://oiaero.com/plans/)REQUEST A QUOTATION (https://oiaero.com/quote/)
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
 "A320" and related aircraft trademarks belong to Airbus. OI Aviation is independent and not affiliated with or endorsed by Airbus.
 Chat with us
 
 === PAGE: A320 FAP Simulator (https://oiaero.com/fap/) ===
-A320 FAP Simulator · OI Aviation
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
+FeaturesTutorialManual (https://oiaero.com/A320_FAP_User_Manual.pdf)The PanelDownloadNotice
 AIRBUS A320 · CIDS · FAP
 A320 FAP Simulator
 Train on a full replica of the Airbus A320 Flight Attendant Panel: cabin lighting, doors and slides, PRAM announcements, water/waste, lavatory smoke and evacuation signalling.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_v4.4.apk) DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_Setup_v4.4.exe) WATCH TUTORIAL User Manual (PDF) — every function explained (https://oiaero.com/A320_FAP_User_Manual.pdf)
-v 4.4 · Android 7.0+ tablet · Windows 10 / 11 PC (64-bit)
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_v4.4.apk)DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_Setup_v4.4.exe)WATCH TUTORIAL
+User Manual (PDF) — every function explained (https://oiaero.com/A320_FAP_User_Manual.pdf)
+v4.4 · Android 7.0+ tablet · Windows 10 / 11 PC (64-bit)
 Offline Ready
 Activate once online, then everything runs on the tablet, even with no internet in the classroom.
 Authentic A320 CIDS Logic
@@ -31,11 +111,14 @@ A full walk-through of the panel, page by page: lighting, audio and PRAM, doors 
 Watch on YouTube → (https://www.youtube.com/watch?v=e8sobkysJ18)
 Note: PRAM (pre-recorded announcements and boarding music) is an airline option. Not every A320 has it. Without PRAM, the cabin crew make all announcements with the handset, and there is no boarding music from the FAP.
 User Manual (PDF)
-52 pages: every page, key and hard key explained with screenshots, plus step-by-step training drills and troubleshooting. DOWNLOAD PDF (https://oiaero.com/A320_FAP_User_Manual.pdf)
+52 pages: every page, key and hard key explained with screenshots, plus step-by-step training drills and troubleshooting.
+DOWNLOAD PDF (https://oiaero.com/A320_FAP_User_Manual.pdf)
 Instructor Guide (PDF)
-34 pages for the instructor: classroom set-up, license codes, ten lesson plans with expected results, and an assessment checklist. DOWNLOAD PDF (https://oiaero.com/A320_FAP_Instructor_Guide.pdf)
+34 pages for the instructor: classroom set-up, license codes, ten lesson plans with expected results, and an assessment checklist.
+DOWNLOAD PDF (https://oiaero.com/A320_FAP_Instructor_Guide.pdf)
 Feature Sources & A320 Conformance (PDF)
-Where every feature comes from and how it compares with the real A320 CIDS Flight Attendant Panel, with the sources used. DOWNLOAD PDF (https://oiaero.com/A320_FAP_Sources_and_Conformance.pdf)
+Where every feature comes from and how it compares with the real A320 CIDS Flight Attendant Panel, with the sources used.
+DOWNLOAD PDF (https://oiaero.com/A320_FAP_Sources_and_Conformance.pdf)
 THE PANEL
 Every page of the classic CIDS FAP
 Follows the real A320: grey keys are available, green is selected, amber is caution and red is alarm. The FAP screen shows only the real A320 FAP. Everything the instructor simulates (cockpit, passengers, doors, aircraft, maintenance) is in a separate SIM CONTROL panel outside the FAP.
@@ -86,39 +169,43 @@ PRAM announcements and cabin chimes
 Evacuation command active
 Free 14-day trial, then a license code
 Free 14-day trial: the first time the app opens with an internet connection, a free 14-day trial starts on that device. Every function works, no code needed. After 14 days the app asks for a license code.
-To activate, enter your license code (for example A320-k7Rm9Qx2 ), exactly as given: capital and small letters matter. Activation needs an internet connection once. Each code works on one device only; after activation the simulator runs offline. Ask your instructor for a code.
+To activate, enter your license code (for example A320-k7Rm9Qx2), exactly as given: capital and small letters matter. Activation needs an internet connection once. Each code works on one device only; after activation the simulator runs offline. Ask your instructor for a code.
 New tablet or PC? Ask your instructor or administrator to move the license, then enter the same code on the new device.
-Updates: the app checks for a new version when it starts, and ⚙ SETTINGS has Check for updates . Tap Update now: it downloads and opens the installer. Your license stays active.
+Updates: the app checks for a new version when it starts, and ⚙ SETTINGS has Check for updates. Tap Update now: it downloads and opens the installer. Your license stays active.
 No code yet? Try the free demo with code A320-DEMO (no internet needed). The demo includes one lighting function (MAIN ON/OFF) and one audio function (boarding music); the other functions ask for a license code.
-Android APK · v 4.4
+Android APK · v4.4
 DOWNLOAD
 Scan to install on your tablet
-1 Scan the QR code with the tablet camera, or tap Download APK.
-2 Allow "Install unknown apps" for your browser when Android asks.
-3 Open the app (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. Hold the tablet in landscape.
+1Scan the QR code with the tablet camera, or tap Download APK.
+2Allow "Install unknown apps" for your browser when Android asks.
+3Open the app (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. Hold the tablet in landscape.
 DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_v4.4.apk)
 WINDOWS
 Install on a Windows PC
-1 Download the Setup and open it.
-2 If Windows shows "Windows protected your PC", click More info, then Run anyway.
-3 Follow the Setup (Next, accept the notice, Install). A desktop shortcut is created.
-4 Open A320 FAP Simulator (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial.
-DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_Setup_v4.4.exe) Setup · v 4.4 · Windows 10 / 11, 64-bit
+1Download the Setup and open it.
+2If Windows shows "Windows protected your PC", click More info, then Run anyway.
+3Follow the Setup (Next, accept the notice, Install). A desktop shortcut is created.
+4Open A320 FAP Simulator (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial.
+DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_Setup_v4.4.exe)Setup · v4.4 · Windows 10 / 11, 64-bit
 IMPORTANT NOTICE & DISCLAIMER
-This software ( A320 FAP Simulator ) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
-1 . NOT AN OFFICIALLY CERTIFIED FTD : This application is a classroom supplement and is NOT certified by Airbus, FAA, EASA, CAAP, or any civil aviation authority for official type-rating or flight training credits.
-2 . NO AFFILIATION : "A320" and related aircraft trademarks belong to Airbus. Overdrive Interactive is an independent entity with no official endorsement or affiliation with Airbus.
-3 . ACCURACY & LIABILITY : While modeled for realistic interaction, operational variances may exist. This software must NOT be used for real-world aircraft operation, checklist validation, or actual emergency procedures. Overdrive Interactive assumes no liability for misuse. © OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+This software (A320 FAP Simulator) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
+1.NOT AN OFFICIALLY CERTIFIED FTD: This application is a classroom supplement and is NOT certified by Airbus, FAA, EASA, CAAP, or any civil aviation authority for official type-rating or flight training credits.
+2.NO AFFILIATION: "A320" and related aircraft trademarks belong to Airbus. Overdrive Interactive is an independent entity with no official endorsement or affiliation with Airbus.
+3.ACCURACY & LIABILITY: While modeled for realistic interaction, operational variances may exist. This software must NOT be used for real-world aircraft operation, checklist validation, or actual emergency procedures. Overdrive Interactive assumes no liability for misuse.
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
 A320 FAP Simulator is a training aid, not for operational use. Always follow your airline cabin crew manual.
 Chat with us
 
 === PAGE: A320 MCDU Trainer (https://oiaero.com/mcdu/) ===
-A320 MCDU Trainer · OI Aviation
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
+FeaturesTutorialMCDU pagesDownloadNotice
 AIRBUS A320 · MCDU · ND · WXR
 A320 MCDU Trainer
 Program the A320 MCDU, watch the flight on the Navigation Display and learn to read the weather radar. Then fly the route and see the waypoints sequence.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.3/A320_MCDU_Trainer_v2.3.apk) DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.3/A320_MCDU_Trainer_Setup_v2.3.exe) WATCH TUTORIAL
-v 2.3 · Android 7.0+ tablet or phone · Windows 10 / 11 PC (64-bit)
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.3/A320_MCDU_Trainer_v2.3.apk)DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.3/A320_MCDU_Trainer_Setup_v2.3.exe)WATCH TUTORIAL
+v2.3 · Android 7.0+ tablet or phone · Windows 10 / 11 PC (64-bit)
 Cold & dark to shutdown
 Overhead panel with BAT 1 / 2, EXT PWR, APU MASTER SW, START and BLEED, the three ADIRS selectors with ON BATT and ALIGN lights, and the engine MODE and MASTER switches. Align the IRS on IRS INIT, start the engines, fly, then shut down.
 Departure & arrival
@@ -139,9 +226,11 @@ A complete flight, cold and dark to shutdown
 A complete flight, Manila to Cebu: cold and dark, batteries, ground power, ADIRS and APU, INIT A, IRS INIT and the IRS check, departure and arrival, INIT B and PERF, engine start, take-off, weather radar, descent preparation, the approach phase, a go-around and a second approach, landing, the CFDS report and the shutdown.
 Watch on YouTube → (https://www.youtube.com/watch?v=w3Dl40Nd_G4)
 Instructor Guide (PDF)
-45 pages for the instructor: classroom set-up, knobs and switches, license codes, quick reference, twelve lesson plans with answer keys (including cold and dark to shutdown, departure and arrival procedures, system faults, CFDS / CIDS tests, and the approach, go-around and diversion), and an assessment checklist. DOWNLOAD PDF (https://oiaero.com/A320_MCDU_Trainer_Instructor_Guide.pdf)
+45 pages for the instructor: classroom set-up, knobs and switches, license codes, quick reference, twelve lesson plans with answer keys (including cold and dark to shutdown, departure and arrival procedures, system faults, CFDS / CIDS tests, and the approach, go-around and diversion), and an assessment checklist.
+DOWNLOAD PDF (https://oiaero.com/A320_MCDU_Trainer_Instructor_Guide.pdf)
 Feature Sources & A320 Conformance (PDF)
-Where every feature comes from and how it compares with the real A320 MCDU, ND and weather radar, with the sources used. DOWNLOAD PDF (https://oiaero.com/A320_MCDU_Trainer_Sources_and_Conformance.pdf)
+Where every feature comes from and how it compares with the real A320 MCDU, ND and weather radar, with the sources used.
+DOWNLOAD PDF (https://oiaero.com/A320_MCDU_Trainer_Sources_and_Conformance.pdf)
 MCDU PAGES
 The pages a student uses first
 White is for titles and prompts, blue for data you can change, green for active data, amber boxes for required entries, magenta for constraints and yellow for a temporary flight plan.
@@ -182,39 +271,43 @@ CFDS LAST LEG REPORT: the faults of the flight with UTC and ATA
 On a phone the keyboard sits beside the display
 Free 14-day trial, then a license code
 Free 14-day trial: the first time the app opens with an internet connection, a free 14-day trial starts on that device. Every function works, no code needed. After 14 days the app asks for a license code.
-To activate, enter your license code (for example MCDU-k7Rm9Qx2 ), exactly as given: capital and small letters matter. Activation needs an internet connection once. Each code works on one device only. A320 FAP codes do not work in this app. Ask your instructor for a code.
-New device? On the old one tap ⚙ Settings, then Deactivate & Transfer License , then enter the same code on the new one.
+To activate, enter your license code (for example MCDU-k7Rm9Qx2), exactly as given: capital and small letters matter. Activation needs an internet connection once. Each code works on one device only. A320 FAP codes do not work in this app. Ask your instructor for a code.
+New device? On the old one tap ⚙ Settings, then Deactivate & Transfer License, then enter the same code on the new one.
 No code yet? Try the free demo with code MCDU-DEMO (no internet needed): the INIT and F-PLN pages and the Navigation Display.
-Android APK · v 2.3
+Android APK · v2.3
 DOWNLOAD
 Scan to install on your device
-1 Scan the QR code with the tablet or phone camera, or tap Download APK.
-2 Allow "Install unknown apps" for your browser when Android asks.
-3 Open the app (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. Hold the device in landscape.
+1Scan the QR code with the tablet or phone camera, or tap Download APK.
+2Allow "Install unknown apps" for your browser when Android asks.
+3Open the app (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. Hold the device in landscape.
 DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.3/A320_MCDU_Trainer_v2.3.apk)
 WINDOWS
 Install on a Windows PC
-1 Download the Setup and open it.
-2 If Windows shows "Windows protected your PC", click More info, then Run anyway.
-3 Follow the Setup (Next, accept the notice, Install). A desktop shortcut is created.
-4 Open A320 MCDU Trainer (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. On a PC you can type on the MCDU with the computer keyboard.
-DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.3/A320_MCDU_Trainer_Setup_v2.3.exe) Setup · v 2.3 · Windows 10 / 11, 64-bit
+1Download the Setup and open it.
+2If Windows shows "Windows protected your PC", click More info, then Run anyway.
+3Follow the Setup (Next, accept the notice, Install). A desktop shortcut is created.
+4Open A320 MCDU Trainer (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. On a PC you can type on the MCDU with the computer keyboard.
+DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.3/A320_MCDU_Trainer_Setup_v2.3.exe)Setup · v2.3 · Windows 10 / 11, 64-bit
 IMPORTANT NOTICE & DISCLAIMER
-This software ( A320 MCDU Trainer ) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
-1 . NOT AN OFFICIALLY CERTIFIED FTD : This application is a classroom supplement and is NOT certified by Airbus, FAA, EASA, CAAP, or any civil aviation authority for official type-rating or flight training credits.
-2 . NO AFFILIATION : "A320" and related aircraft trademarks belong to Airbus. Overdrive Interactive is an independent entity with no official endorsement or affiliation with Airbus.
-3 . TRAINING DATA ONLY : All waypoints, navaids, frequencies, weather and performance figures are simplified or fictional training data. Airport positions are approximate. Never use them for flight planning or navigation.
-4 . ACCURACY & LIABILITY : While modeled for realistic interaction, operational variances may exist. This software must NOT be used for real-world aircraft operation or flight preparation. Overdrive Interactive assumes no liability for misuse. © OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+This software (A320 MCDU Trainer) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
+1.NOT AN OFFICIALLY CERTIFIED FTD: This application is a classroom supplement and is NOT certified by Airbus, FAA, EASA, CAAP, or any civil aviation authority for official type-rating or flight training credits.
+2.NO AFFILIATION: "A320" and related aircraft trademarks belong to Airbus. Overdrive Interactive is an independent entity with no official endorsement or affiliation with Airbus.
+3.TRAINING DATA ONLY: All waypoints, navaids, frequencies, weather and performance figures are simplified or fictional training data. Airport positions are approximate. Never use them for flight planning or navigation.
+4.ACCURACY & LIABILITY: While modeled for realistic interaction, operational variances may exist. This software must NOT be used for real-world aircraft operation or flight preparation. Overdrive Interactive assumes no liability for misuse.
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
 A320 MCDU Trainer uses fictional training data. Never use it for flight planning or navigation.
 Chat with us
 
 === PAGE: A320 Cabin Safety (https://oiaero.com/safety/) ===
-A320 Cabin Safety · OI Aviation
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
+FeaturesDocumentsScreensDownloadNotice
 CABIN CREW · EMERGENCY EQUIPMENT
 A320 Cabin Safety
 Learn where every piece of emergency equipment is stowed in the A320 cabin, then test yourself with a quiz and a drag-and-drop exam.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/safety-v1.3/A320_Cabin_Safety_v1.3.apk) DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/safety-v1.3/A320_Cabin_Safety_Setup_v1.3.exe)
-v 1.3 · Android 7.0+ tablet or phone · Windows 10 / 11 PC (64-bit)
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/safety-v1.3/A320_Cabin_Safety_v1.3.apk)DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/safety-v1.3/A320_Cabin_Safety_Setup_v1.3.exe)
+v1.3 · Android 7.0+ tablet or phone · Windows 10 / 11 PC (64-bit)
 FEATURES
 Learn it, practise it, prove it
 A real A320 cabin
@@ -232,100 +325,156 @@ A new install starts a free 14-day trial (internet needed once), with every func
 DOCUMENTS
 Manual, instructor guide and sources
 User Manual (PDF)
-Installing on Android and Windows, the license code, the LOCATIONS chart, the QUIZ, the EXAM and its result, SETTINGS and updates, and troubleshooting. DOWNLOAD PDF (https://oiaero.com/A320_Cabin_Safety_User_Manual.pdf)
+Installing on Android and Windows, the license code, the LOCATIONS chart, the QUIZ, the EXAM and its result, SETTINGS and updates, and troubleshooting.
+DOWNLOAD PDF (https://oiaero.com/A320_Cabin_Safety_User_Manual.pdf)
 Instructor Guide (PDF)
-Classroom set-up and license codes, how to read the chart, a 45-minute lesson plan, discussion points by category, QUIZ and EXAM scoring, the full answer key and a printable assessment checklist. DOWNLOAD PDF (https://oiaero.com/A320_Cabin_Safety_Instructor_Guide.pdf)
+Classroom set-up and license codes, how to read the chart, a 45-minute lesson plan, discussion points by category, QUIZ and EXAM scoring, the full answer key and a printable assessment checklist.
+DOWNLOAD PDF (https://oiaero.com/A320_Cabin_Safety_Instructor_Guide.pdf)
 Equipment Sources & A320 Conformance (PDF)
-Where every item on the chart comes from: the Airbus A320 Aircraft Characteristics, the FAA and EASA rules, and what is typical airline practice. DOWNLOAD PDF (https://oiaero.com/A320_Cabin_Safety_Sources_and_Conformance.pdf)
+Where every item on the chart comes from: the Airbus A320 Aircraft Characteristics, the FAA and EASA rules, and what is typical airline practice.
+DOWNLOAD PDF (https://oiaero.com/A320_Cabin_Safety_Sources_and_Conformance.pdf)
 SCREENS
 A closer look
 Tap a location: everything stowed at the Door 1L crew station
 QUIZ: drag the item to the right location
 EXAM: ten items, any order, no hints
 EXAM RESULT: score, percentage and every answer
-Android APK · v 1.3
+Android APK · v1.3
 DOWNLOAD
 Scan to install on your device
-1 Scan the QR code with the tablet or phone (or tap DOWNLOAD APK).
-2 Open the downloaded file. If Android asks, allow "Install unknown apps" for your browser.
-3 Tap Install and open A320 Cabin Safety (internet needed once): your free 14-day trial starts. Enter your license code (SAFETY-xxxxxxxx) anytime to keep it after the trial.
-4 Open LOCATIONS to learn, then QUIZ and EXAM to test yourself.
+1Scan the QR code with the tablet or phone (or tap DOWNLOAD APK).
+2Open the downloaded file. If Android asks, allow "Install unknown apps" for your browser.
+3Tap Install and open A320 Cabin Safety (internet needed once): your free 14-day trial starts. Enter your license code (SAFETY-xxxxxxxx) anytime to keep it after the trial.
+4Open LOCATIONS to learn, then QUIZ and EXAM to test yourself.
 DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/safety-v1.3/A320_Cabin_Safety_v1.3.apk)
 WINDOWS
 Install on a Windows PC
-1 Download the Setup file and run it.
-2 If Windows SmartScreen appears, choose "More info" then "Run anyway" (the installer is not code-signed).
-3 Open A320 Cabin Safety from the Start menu or the desktop (internet needed once): your free 14-day trial starts. Enter your license code anytime to keep it after the trial.
-DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/safety-v1.3/A320_Cabin_Safety_Setup_v1.3.exe) Setup · v 1.3 · Windows 10 / 11, 64-bit
+1Download the Setup file and run it.
+2If Windows SmartScreen appears, choose "More info" then "Run anyway" (the installer is not code-signed).
+3Open A320 Cabin Safety from the Start menu or the desktop (internet needed once): your free 14-day trial starts. Enter your license code anytime to keep it after the trial.
+DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/safety-v1.3/A320_Cabin_Safety_Setup_v1.3.exe)Setup · v1.3 · Windows 10 / 11, 64-bit
 IMPORTANT NOTICE & DISCLAIMER
-This software ( A320 Cabin Safety ) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
-1 . NOT AN APPROVED TRAINING DEVICE : A320 Cabin Safety is not approved by Airbus, FAA, EASA, CAAP or any civil aviation authority and is not part of any aircraft or airline system.
-2 . NO AFFILIATION : "A320" and related aircraft trademarks belong to Airbus. Overdrive Interactive is an independent entity with no official endorsement or affiliation with Airbus or any airline.
-3 . TYPICAL LAYOUT ONLY : The chart shows a typical A320 single-class cabin of 180 seats. The kind, number and stowage of emergency equipment differ between airlines and aircraft; the airline's approved manuals and on-board equipment chart always take precedence.
-4 . LICENSE : A new install includes a free 14-day trial (internet needed once). After the trial, A320 Cabin Safety needs a license code (SAFETY-xxxxxxxx). Activation needs an internet connection once; each code works on one device at a time. © OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+This software (A320 Cabin Safety) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
+1.NOT AN APPROVED TRAINING DEVICE: A320 Cabin Safety is not approved by Airbus, FAA, EASA, CAAP or any civil aviation authority and is not part of any aircraft or airline system.
+2.NO AFFILIATION: "A320" and related aircraft trademarks belong to Airbus. Overdrive Interactive is an independent entity with no official endorsement or affiliation with Airbus or any airline.
+3.TYPICAL LAYOUT ONLY: The chart shows a typical A320 single-class cabin of 180 seats. The kind, number and stowage of emergency equipment differ between airlines and aircraft; the airline's approved manuals and on-board equipment chart always take precedence.
+4.LICENSE: A new install includes a free 14-day trial (internet needed once). After the trial, A320 Cabin Safety needs a license code (SAFETY-xxxxxxxx). Activation needs an internet connection once; each code works on one device at a time.
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
 A320 Cabin Safety shows a typical layout; always follow the airline's own equipment chart and procedures.
 Chat with us
 
 === PAGE: Cabin Entertainment (https://oiaero.com/cabin/) ===
-Cabin Entertainment · OI Aviation
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
+FeaturesManualScreensDownloadNotice
 SEATBACK · FILMS · MUSIC · MOVING MAP
 Cabin Entertainment
 The seatback entertainment system, on a tablet or a PC. Choose a language, then watch films and series, listen to music and follow the flight on the moving map.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/cabin-v1.5/Cabin_Entertainment_v1.5.apk) DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/cabin-v1.5/Cabin_Entertainment_Setup_v1.5.exe)
-v 1.5 · Android 7.0+ tablet or phone · Windows 10 / 11 PC (64-bit)
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/cabin-v1.6/Cabin_Entertainment_v1.6.apk)DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/cabin-v1.6/Cabin_Entertainment_Setup_v1.6.exe)
+v1.6 · Android 7.0+ tablet or phone · Windows 10 / 11 PC (64-bit)
 FEATURES
 Everything a passenger finds on the seatback
 Welcome in eight languages
 Like a real seatback after boarding: a welcome screen with round greetings (Hello, Mabuhay!, ¡Hola!, Bonjour, Ciao!, こんにちは, 안녕하세요, 你好). The home screen then greets the passenger in that language.
 Films and series
-A streaming-style home with Movies, Series, Documentary and Classics shelves: open movies such as Spring, Sprite Fright and Tears of Steel, the Caminandes series, NASA documentaries and classics. Films start the moment you tap them.
+A streaming-style home with Movies, Series, Documentary and Classics shelves: open movies such as Spring, Sprite Fright and Tears of Steel, the Caminandes series, NASA documentaries and classics. Films start the moment you tap them, and films with dialogue have subtitles (CC) in all eight languages.
 25-song music library
 Jazz, chill, lo-fi, acoustic, vocal, pop, electronic, cinematic, classical and vintage songs. Genre filters, play / pause / next / previous, volume, and the next song starts by itself.
 Moving map
 Flight Info shows the flight from Paris to Barcelona on a map of France, Spain and the Mediterranean, with departure and arrival times, distance flown and to go, altitude, ground speed and outside temperature.
 Seat service and system diagram
-Call the attendant or switch the reading light, and open a schematic of how a cabin entertainment system is wired, from the control panel and head-end to every seat.
+Call the attendant or switch the reading light, and open a schematic of how a cabin entertainment system is wired, from the control panel and head-end to every seat, with a picture of every part: point at one with the mouse or tap it to see what it does.
 Free 14-day trial, license code, offline use, updates
 A new install starts a free 14-day trial (internet needed once), with every function. After that, activate once with a license code (CABIN-xxxxxxxx, one device at a time); then everything works offline. When the device is online, the app checks for a new version at start (and from SETTINGS) and installs it in place.
 USER MANUAL
 How to use Cabin Entertainment
 User Manual (PDF)
-Installing on Android and Windows, the welcome screen and languages, home, movies and TV, the film player, the music library, Flight Info, Service, the system diagram, SETTINGS and updates, and the credits and licences of every film and song. DOWNLOAD PDF (https://oiaero.com/Cabin_Entertainment_User_Manual.pdf)
+Installing on Android and Windows, the welcome screen and languages, home, movies and TV, the film player, the music library, Flight Info, Service, the system diagram, SETTINGS and updates, and the credits and licences of every film and song.
+DOWNLOAD PDF (https://oiaero.com/Cabin_Entertainment_User_Manual.pdf)
 SCREENS
 A closer look
 Welcome screen: choose a language to get started
 Music library with genre filters and the now-playing card
 Flight Info: moving map, progress strip and readouts
 TV: series, documentaries and classics
-Android APK · v 1.5
+Android APK · v1.6
 DOWNLOAD
 Scan to install on your device
-1 Scan the QR code with the tablet or phone (or tap DOWNLOAD APK).
-2 Open the downloaded file. If Android asks, allow "Install unknown apps" for your browser.
-3 Tap Install and open Cabin Entertainment (internet needed once): your free 14-day trial starts. Enter your license code (CABIN-xxxxxxxx) anytime to keep it after the trial.
-4 Pick a language and enjoy the flight.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/cabin-v1.5/Cabin_Entertainment_v1.5.apk)
+1Scan the QR code with the tablet or phone (or tap DOWNLOAD APK).
+2Open the downloaded file. If Android asks, allow "Install unknown apps" for your browser.
+3Tap Install and open Cabin Entertainment (internet needed once): your free 14-day trial starts. Enter your license code (CABIN-xxxxxxxx) anytime to keep it after the trial.
+4Pick a language and enjoy the flight.
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/cabin-v1.6/Cabin_Entertainment_v1.6.apk)
 WINDOWS
 Install on a Windows PC
-1 Download the Setup file and run it.
-2 If Windows SmartScreen appears, choose "More info" then "Run anyway" (the installer is not code-signed).
-3 Open Cabin Entertainment from the Start menu or the desktop (internet needed once): your free 14-day trial starts. Enter your license code anytime to keep it after the trial.
-DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/cabin-v1.5/Cabin_Entertainment_Setup_v1.5.exe) Setup · v 1.5 · Windows 10 / 11, 64-bit
+1Download the Setup file and run it.
+2If Windows SmartScreen appears, choose "More info" then "Run anyway" (the installer is not code-signed).
+3Open Cabin Entertainment from the Start menu or the desktop (internet needed once): your free 14-day trial starts. Enter your license code anytime to keep it after the trial.
+DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/cabin-v1.6/Cabin_Entertainment_Setup_v1.6.exe)Setup · v1.6 · Windows 10 / 11, 64-bit
 IMPORTANT NOTICE & DISCLAIMER
-This software ( Cabin Entertainment ) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
-1 . NOT AN AIRLINE OR AIRCRAFT SYSTEM : Cabin Entertainment is not certified by Airbus, FAA, EASA, CAAP or any civil aviation authority and is not part of any aircraft or airline entertainment system.
-2 . NO AFFILIATION : "A320" and related aircraft trademarks belong to Airbus. Overdrive Interactive is an independent entity with no official endorsement or affiliation with Airbus or any airline.
-3 . SIMULATED FLIGHT DATA : The moving map, flight times and readouts are simulated for demonstration. Never use them for flight planning or navigation.
-4 . LICENSE : A new install includes a free 14-day trial (internet needed once). After the trial, Cabin Entertainment needs a license code (CABIN-xxxxxxxx). Activation needs an internet connection once; each code works on one device at a time.
-5 . OPENLY LICENSED CONTENT : All films and music are Creative Commons (CC BY / CC0) or public-domain works. Each title shows its credit on screen, and the full list of sources and licences is in the user manual. © OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+This software (Cabin Entertainment) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
+1.NOT AN AIRLINE OR AIRCRAFT SYSTEM: Cabin Entertainment is not certified by Airbus, FAA, EASA, CAAP or any civil aviation authority and is not part of any aircraft or airline entertainment system.
+2.NO AFFILIATION: "A320" and related aircraft trademarks belong to Airbus. Overdrive Interactive is an independent entity with no official endorsement or affiliation with Airbus or any airline.
+3.SIMULATED FLIGHT DATA: The moving map, flight times and readouts are simulated for demonstration. Never use them for flight planning or navigation.
+4.LICENSE: A new install includes a free 14-day trial (internet needed once). After the trial, Cabin Entertainment needs a license code (CABIN-xxxxxxxx). Activation needs an internet connection once; each code works on one device at a time.
+5.OPENLY LICENSED CONTENT: All films and music are Creative Commons (CC BY / CC0) or public-domain works. Each title shows its credit on screen, and the full list of sources and licences is in the user manual.
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
 Cabin Entertainment is not an airline or aircraft system. Flight data is simulated.
 Chat with us
 
+=== PAGE: Plans and pricing (https://oiaero.com/plans/) ===
+Plan prices per device per month (USD): A320 MCDU Trainer 6.50, A320 FAP Simulator 5.50, A320 Cabin Safety 2.75, Cabin Entertainment 1.75, OI A320 Suite (all four apps) 13.50. Volume discount per app: 10-19 devices 5%, 20-49 devices 10%, 50-100 devices 15%. Yearly billing = 10 months (2 months free). More than 100 devices: custom quotation.
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
+FOR SCHOOLS AND COMPANIES
+Plans and pricing
+One simple price per device, paid monthly or yearly. Support and app updates are included. Pay by PayPal when you receive your billing statement: nothing is charged automatically.
+PER APP
+Choose your apps
+A320 MCDU Trainer · PilotsUSD …
+A320 FAP Simulator · Cabin crewUSD …
+A320 Cabin Safety · Cabin crewUSD …
+Cabin Entertainment · Cabin crewUSD …
+Per device per month.
+BEST VALUE
+OI A320 Suite
+All four apps in one, for pilots and cabin crew.
+USD … / device / month
+CUSTOM
+For larger schools
+More than 100 devices, a one-time license with monthly support, or updates made for your school. Tell us what you need and we send you a quotation.
+REQUEST A QUOTATION (https://oiaero.com/quote/)
+• Price per device (computer or tablet), in US dollars.
+• Support and app updates are included.
+• Yearly billing: pay 10 months, get 12 (2 months free).
+• Volume discount: 5% for 10–19 devices, 10% for 20–49, 15% for 50–100.
+• Codes are emailed after the payment is confirmed.
+• Apps stop working 7 days after an unpaid period ends, and work again once it is paid.
+Price calculator
+PER APPOI A320 SUITE
+MONTHLYYEARLY
+A320 MCDU TrainerA320 FAP SimulatorA320 Cabin SafetyCabin Entertainment
+USD 0.00 per month
+Request this plan
+We confirm your email with a code first: your license codes are sent only to this address.
+SCHOOL OR COMPANY *CONTACT PERSON *
+EMAIL * (we send the code, the statements and your license codes here)SEND CODE
+PHONE (optional)COUNTRY *MESSAGE (optional: start date, questions)
+Website
+SEND PLAN REQUESTEnter the devices in the calculator above.
+Questions? Write to info@oiaero.com. Licenses follow our License Agreement (https://oiaero.com/terms/).
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
+Chat with us
+
 === PAGE: About OI Aviation (https://oiaero.com/about/) ===
-About OI Aviation · For schools
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
 ABOUT US
 Affordable A320 practice software for aviation schools
-OI Aviation makes realistic A320 practice apps that a school buys once and uses for good: on a tablet or PC, in the classroom or at home, with no yearly fees.
+OI Aviation makes realistic A320 practice apps for a simple price per device: on a tablet or PC, in the classroom or at home, with no per-student fees.
 Why we started
 OI Aviation began with an A320 Flight Attendant Panel simulator for an aviation college in the Philippines. Students got very little time on real trainers. Most training software is sold as a yearly subscription, often per student. Many schools can't afford that.
 So we built our own practice tools. They follow the real A320. They're easy to set up in a lab. And they're priced for schools. Today there are four apps for pilots and cabin crew: A320 MCDU Trainer, A320 FAP Simulator, A320 Cabin Safety and Cabin Entertainment.
@@ -338,11 +487,11 @@ JP
 Jefrain Paigalan
 Developer / Co-Founder
 Leads security and development, with a background in networking and infrastructure. He keeps the apps, servers and accounts secure and works directly with schools.
-Portfolio ↗ (https://oiaero.com/jefrain/) LinkedIn ↗ (https://www.linkedin.com/in/jefrain-paigalan-88a523220/)
+Portfolio ↗ (https://oiaero.com/jefrain/)LinkedIn ↗ (https://www.linkedin.com/in/jefrain-paigalan-88a523220/)
 Based in Kidapawan City, Philippines.
 What we promise
-One payment, lifetime use
-A license per device with no yearly or per-student fees. Any number of students can practise on it.
+One simple price per device
+Monthly or yearly, with support and updates included and no per-student fees. Any number of students can practise on a device.
 Built to follow the real A320
 Each app is checked against A320 references; the sources and conformance reports are published.
 Works offline in the classroom
@@ -355,111 +504,128 @@ How buying works
 Try it free
 Install any app: every new install has a free 14-day trial with every function.
 2
-Ask for a quotation
-Tell us the apps and the number of devices. Volume discounts apply automatically.
+Choose a plan
+See the prices per device on our plans page, or ask for a quotation. Volume discounts apply automatically.
 3
-Invoice and payment
-We send an invoice with the payment details and schedule.
+Billing statement
+We email a billing statement each month or year, and you pay it by PayPal. Nothing is charged automatically.
 4
 License codes
-You receive one license code per device, ready to enter in each app.
+After the first payment you receive your license codes by email, ready to enter in each app.
 5
 Support
-Updates are free, and we move a license when a computer or tablet is replaced.
+Support and updates are included, and we move a license when a computer or tablet is replaced.
 Why schools save with us
-TYPICAL TRAINING APPS OI AVIATION
-How you pay Every year Once
-Who you pay for Often per student Per device
-Students per device One account each Unlimited
-After a few years Cost keeps growing Already paid
-Internet in class Often required Not needed after activation
-Volume discounts for 10 or more devices, and an extra discount when a school takes all four apps.
+TYPICAL TRAINING APPSOI AVIATION
+How you payYearly contractMonthly or yearly, no automatic charges
+Who you pay forOften per studentPer device
+Students per deviceOne account eachUnlimited
+Support and updatesOften extraIncluded
+Internet in classOften requiredNot needed after activation
+Volume discounts for 10 or more devices, two months free on yearly billing, and a lower price when a school takes all four apps as the OI A320 Suite.
 Ready for a quotation?
 Tell us your school, the apps and the number of devices. We reply with a quotation, usually within one working day.
-REQUEST A QUOTATION (https://oiaero.com/quote/) or write to info@oiaero.com
-Questions about an app you already use: support@oiaero.com . Licenses follow our License Agreement (https://oiaero.com/terms/) . © OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+REQUEST A QUOTATION (https://oiaero.com/quote/)or write to info@oiaero.com
+Questions about an app you already use: support@oiaero.com. Licenses follow our License Agreement (https://oiaero.com/terms/).
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
 Chat with us
 
 === PAGE: Request a quotation (https://oiaero.com/quote/) ===
-Request a quotation · OI Aviation
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
 FOR SCHOOLS AND COMPANIES
 Request a quotation
 Tell us who you are, the apps and how many computers or tablets will use them. Our team prepares your quotation, with the volume discounts that apply, and emails it to you.
+SCHOOL OR COMPANY *CONTACT PERSON *EMAIL * (we send the quotation here)PHONE (optional)COUNTRY *
 CURRENCY
-₱ PESO US$ DOLLAR
+₱ PESOUS$ DOLLAR
 APPS AND NUMBER OF DEVICES (COMPUTERS OR TABLETS) *
-A320 MCDU Trainer Pilots A320 FAP Simulator Cabin crew A320 Cabin Safety Cabin crew Cabin Entertainment Cabin crew MESSAGE (optional: schedule, questions, anything we should know)
-SEND REQUEST Our team emails you the quotation, usually within one working day.
-Prefer email? Write to info@oiaero.com . Licenses follow our License Agreement (https://oiaero.com/terms/) . © OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+A320 MCDU TrainerPilotsA320 FAP SimulatorCabin crewA320 Cabin SafetyCabin crewCabin EntertainmentCabin crew
+MESSAGE (optional: schedule, questions, anything we should know)
+Website
+SEND REQUESTOur team emails you the quotation, usually within one working day.
+Prefer email? Write to info@oiaero.com. Licenses follow our License Agreement (https://oiaero.com/terms/).
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
 Chat with us
 
-=== PAGE: License Agreement and Terms (https://oiaero.com/terms/) ===
-License Agreement & Terms of Use · OI Aviation
+=== PAGE: License Agreement & Terms of Use (https://oiaero.com/terms/) ===
+OIOI AVIATION (https://oiaero.com/)A320 FAP (https://oiaero.com/fap/)A320 MCDU (https://oiaero.com/mcdu/)CABIN ENTERTAINMENT (https://oiaero.com/cabin/)CABIN SAFETY (https://oiaero.com/safety/)PLANS (https://oiaero.com/plans/)ABOUT (https://oiaero.com/about/)FAQ (https://oiaero.com/#faq)CONTACT (https://oiaero.com/#contact)
+OI AVIATION
 License Agreement & Terms of Use
-For A320 MCDU Trainer, A320 FAP Simulator, A320 Cabin Safety and Cabin Entertainment (the "apps"), on every platform. Last updated 23 November 2026 .
+For A320 MCDU Trainer, A320 FAP Simulator, A320 Cabin Safety and Cabin Entertainment (the "apps"), on every platform. Last updated 22 December 2026.
 In short
-A license code is a lifetime license for one device : one payment, no yearly or per-student fees, any number of students on that device.
+A license code is for one device, with no per-student fees and any number of students on that device.
+On a monthly or yearly plan the code works while the plan is paid. Nothing is charged automatically: you pay each billing statement.
+A license bought outright (by custom quotation, and every license bought before 22 December 2026) is lifetime: it has no end date.
 Every new install has a free 14-day trial.
 When a computer or tablet is replaced, we move the license to the new one.
 The apps and their content belong to OI Aviation. Do not copy, share codes, crack or resell them.
 The apps are for practice and study, not for operational use.
 CONTENTS
-1 . Agreement
-2 . The license
-3 . Free trial
-4 . What you may not do
-5 . Ownership and confidential information
-6 . Practice use only
-7 . Updates and support
-8 . Moving a license to another device
-9 . Payment
-10 . Information we keep
-11 . No warranty
-12 . Limitation of liability
-13 . Ending the license
-14 . Law
-15 . Changes and contact
-1 . Agreement
+1. Agreement
+2. The license
+3. Free trial
+4. What you may not do
+5. Ownership and confidential information
+6. Practice use only
+7. Updates and support
+8. Moving a license to another device
+9. Payment
+10. Information we keep
+11. No warranty
+12. Limitation of liability
+13. Ending the license
+14. Law
+15. Changes and contact
+1.Agreement
 This agreement is between OI Aviation (Overdrive Interactive, Philippines; "we", "us") and the school, company or person who installs or uses the apps ("you"). By installing, activating or using an app you accept these terms. If you use the apps for a school or company, you confirm that you may accept them on its behalf.
 A quotation or invoice from us may add terms for a particular order (for example the number of devices or the payment schedule). Where it does, the quotation or invoice applies to that order.
-2 . The license
-Each license code lets you use one app on one device at a time (a computer, tablet or phone). The license is lifetime : it has no end date and no yearly or per-student fee. Any number of students or instructors may use the app on that device.
+2.The license
+Each license code lets you use one app on one device at a time (a computer, tablet or phone), or on the number of devices the code was issued for. There is no per-student fee: any number of students or instructors may use the app on that device.
+Plan licenses. A license code from a monthly or yearly plan works while the plan is paid. If a billing statement is not paid, the code stops working 7 days after the end of the last paid period, and works again with the same code once the plan is paid. When a plan ends, its codes stop working at the end of the last paid period plus those 7 days.
+Lifetime licenses. A license bought outright (by custom quotation, and every license bought before 22 December 2026) is lifetime: it has no end date and no yearly fee.
 The license is non-exclusive and is not a sale of the software: you receive the right to use the app, not ownership of it. Activation needs an internet connection once; after that the app works offline.
 We keep the activation service running. If we ever had to stop it, we would first give notice and make every reasonable effort to release an update or another way for activated copies to keep working.
-3 . Free trial
+3.Free trial
 A new install starts a free 14-day trial with every function, once per device and app (internet needed to start it). After 14 days the app asks for a license code. A trial is for evaluation; it does not give a license.
-4 . What you may not do
+4.What you may not do
 copy, share, publish or sell license codes, or use one code on more devices than it covers;
 bypass, disable or change the license check or the trial, or help others to do so;
 reverse engineer, decompile or disassemble the apps, except where the law allows it despite this restriction;
 copy, change, rent, resell or redistribute the apps, their pictures, sounds, videos, data or manuals, or build a competing product from them;
 remove or change copyright, trademark or ownership notices.
 Schools may of course show the apps in class and use the manuals to teach with them.
-5 . Ownership and confidential information
-The apps, their source code, design, logic, data, pictures, sounds, texts and manuals are the property of OI Aviation and are protected by copyright (Intellectual Property Code of the Philippines, Republic Act No. 8293, and international treaties). The source code and the way the apps work inside are our trade secrets and confidential information ; you may not try to obtain or disclose them.
+5.Ownership and confidential information
+The apps, their source code, design, logic, data, pictures, sounds, texts and manuals are the property of OI Aviation and are protected by copyright (Intellectual Property Code of the Philippines, Republic Act No. 8293, and international treaties). The source code and the way the apps work inside are our trade secrets and confidential information; you may not try to obtain or disclose them.
 Airbus, A320 and other names of aircraft, equipment and companies belong to their owners and are used only to describe what the apps simulate. OI Aviation is independent and is not affiliated with, endorsed by or approved by Airbus or any airline.
-6 . Practice use only
-The apps are aids for practice and study. They are not approved training devices under any aviation authority, and they do not replace an approved course, simulator or trainer, the airline's manuals and procedures, or instruction by a qualified instructor. Navigation data, routes and layouts are for practice only and must never be used for real flights or operations .
-7 . Updates and support
-Updates of a licensed app are free. Updates may add, change or remove functions. We answer questions about the apps at support@oiaero.com .
-8 . Moving a license to another device
+6.Practice use only
+The apps are aids for practice and study. They are not approved training devices under any aviation authority, and they do not replace an approved course, simulator or trainer, the airline's manuals and procedures, or instruction by a qualified instructor. Navigation data, routes and layouts are for practice only and must never be used for real flights or operations.
+7.Updates and support
+Updates of a licensed app are free, and support is included in every plan. Updates may add, change or remove functions. We answer questions about the apps at support@oiaero.com.
+8.Moving a license to another device
 When a device is replaced, broken or reset, ask us at support@oiaero.com and we move the license code to the new device. Some apps can also release the code themselves (in their settings). A license moves, it does not multiply: the old device stops using it.
-9 . Payment
-Prices, discounts and the payment schedule are those in our quotation or invoice. License codes are delivered after payment or as the invoice states. Because every app can be tried free for 14 days first, payments are not refundable once the codes are delivered, unless the law requires otherwise or we agree in writing. Codes that do not work as described are replaced or refunded.
-10 . Information we keep
+9.Payment
+Prices, discounts and the payment schedule are those on our plans page or in our quotation or invoice. On a plan we email a billing statement for each month or year, due 14 days after the start of the period, and you pay it by PayPal; nothing is charged automatically, and you may end a plan at any time by telling us. License codes are delivered after the first payment or as the invoice states. Because every app can be tried free for 14 days first, payments are not refundable once the codes are delivered, unless the law requires otherwise or we agree in writing. Codes that do not work as described are replaced or refunded.
+10.Information we keep
 To run licenses and trials, our server keeps:
 the license code, the app, the platform (Android or Windows) and the dates of activation, trial and moves;
 a device identifier: a one-way scrambled (hashed) form of the device's hardware ID, so the license still fits after a reinstall;
 for orders and emails: the names, addresses and messages you send us.
-The apps do not collect students' names, scores or other personal data, and we do not sell or share information with advertisers. You can ask us what we keep about you, or to delete it, at info@oiaero.com .
-11 . No warranty
-We work hard to make the apps accurate and reliable, but they are provided "as is" . To the extent the law allows, we do not promise that they are free of errors, that they match a particular aircraft, airline or regulation, or that they suit a particular purpose.
-12 . Limitation of liability
+The apps do not collect students' names, scores or other personal data, and we do not sell or share information with advertisers. You can ask us what we keep about you, or to delete it, at info@oiaero.com.
+11.No warranty
+We work hard to make the apps accurate and reliable, but they are provided "as is". To the extent the law allows, we do not promise that they are free of errors, that they match a particular aircraft, airline or regulation, or that they suit a particular purpose.
+12.Limitation of liability
 To the extent the law allows, we are not liable for indirect or consequential loss (such as lost profit, lost data or interrupted classes), and our total liability for an order is limited to the amount paid for it. Nothing here limits liability that cannot be limited by law.
-13 . Ending the license
+13.Ending the license
 If you seriously break these terms (for example by sharing codes or cracking the license check), we may end the licenses involved after telling you, and you must stop using those copies. You may stop using an app at any time.
-14 . Law
+14.Law
 These terms are governed by the laws of the Republic of the Philippines. We will first try to settle any disagreement in good faith by email.
-15 . Changes and contact
-We may update these terms; the date at the top shows the latest version. Changes never take away a license you already paid for. Business and orders: info@oiaero.com · App support: support@oiaero.com . © OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+15.Changes and contact
+We may update these terms; the date at the top shows the latest version. Changes never take away a license you already paid for. Business and orders: info@oiaero.com · App support: support@oiaero.com.
+© OI Aviation by Overdrive Interactive · Training aids for aviation students, not for operational use.
+OI Aviation is operated by OI Information Technology Solutions · DTI Business Name No. 8670356 · Kidapawan City, Philippines
+Business & orders: info@oiaero.com·App support: support@oiaero.com·Plans & Pricing (https://oiaero.com/plans/)·License & Terms (https://oiaero.com/terms/)
 Chat with us
