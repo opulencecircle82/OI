@@ -3,6 +3,7 @@ Allow: /
 Disallow: /admin/
 Disallow: /support/
 Disallow: /info/
+Disallow: /get/
 
 Host: https://oiaero.com
 Sitemap: https://oiaero.com/sitemap.xml
