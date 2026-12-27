@@ -1,16 +1,15 @@
 {
-  "version": "4.4",
+  "version": "4.5",
   "notes": [
-    "The INSTRUCTOR key is now SIM CONTROL (same panel, new name and icon)",
-    "After reinstalling on a licensed device, the license comes back by itself (no trial)",
-    "Free 14-day trial on new installs (no code needed)"
+    "Two-finger zoom on every screen (Ctrl + mouse wheel on Windows)",
+    "Tap Reset at the bottom right to return to normal size"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_v4.4.apk",
-    "name": "A320_FAP_v4.4.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.5.0/A320_FAP_v4.5.apk",
+    "name": "A320_FAP_v4.5.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.4.0/A320_FAP_Setup_v4.4.exe",
-    "name": "A320_FAP_Setup_v4.4.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.5.0/A320_FAP_Setup_v4.5.exe",
+    "name": "A320_FAP_Setup_v4.5.exe"
   }
 }

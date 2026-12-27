@@ -1,16 +1,15 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "notes": [
-    "Subtitles (CC) in all eight languages on films with dialogue",
-    "Tap CC in the film player to turn subtitles on or off",
-    "Pictures of every part in the system diagram: point at a part or tap it to see what it does"
+    "Two-finger zoom on every screen (Ctrl + mouse wheel on Windows)",
+    "Tap Reset at the bottom right to return to normal size"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/cabin-v1.6/Cabin_Entertainment_v1.6.apk",
-    "name": "Cabin_Entertainment_v1.6.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/cabin-v1.7/Cabin_Entertainment_v1.7.apk",
+    "name": "Cabin_Entertainment_v1.7.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/cabin-v1.6/Cabin_Entertainment_Setup_v1.6.exe",
-    "name": "Cabin_Entertainment_Setup_v1.6.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/cabin-v1.7/Cabin_Entertainment_Setup_v1.7.exe",
+    "name": "Cabin_Entertainment_Setup_v1.7.exe"
   }
 }
