@@ -1,15 +1,15 @@
 {
-  "version": "2.8",
+  "version": "2.9",
   "notes": [
-    "Cockpit printer moved to a tall paper slot on the lower right side of the MCDU",
-    "When something is printed, the paper sticks out of the slot; tap it to read the printout"
+    "Cockpit printer: after PRINT*, a big sheet of paper slides out of the slot beside the MCDU with the report printed on it",
+    "Tap the paper to read it; CLOSE takes the paper out of the printer"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.8/A320_MCDU_Trainer_v2.8.apk",
-    "name": "A320_MCDU_Trainer_v2.8.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.9/A320_MCDU_Trainer_v2.9.apk",
+    "name": "A320_MCDU_Trainer_v2.9.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.8/A320_MCDU_Trainer_Setup_v2.8.exe",
-    "name": "A320_MCDU_Trainer_Setup_v2.8.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.9/A320_MCDU_Trainer_Setup_v2.9.exe",
+    "name": "A320_MCDU_Trainer_Setup_v2.9.exe"
   }
 }
