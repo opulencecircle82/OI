@@ -1,15 +1,16 @@
 {
-  "version": "4.5",
+  "version": "4.6",
   "notes": [
-    "Two-finger zoom on every screen (Ctrl + mouse wheel on Windows)",
-    "Tap Reset at the bottom right to return to normal size"
+    "School quiz: TAKE QUIZ appears when your instructor turns QUIZ MODE on",
+    "Activate a student phone from oiaero.com/r (no code to type)",
+    "Better reading of the student ID card"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.5.0/A320_FAP_v4.5.apk",
-    "name": "A320_FAP_v4.5.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.6.0/A320_FAP_v4.6.apk",
+    "name": "A320_FAP_v4.6.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.5.0/A320_FAP_Setup_v4.5.exe",
-    "name": "A320_FAP_Setup_v4.5.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.6.0/A320_FAP_Setup_v4.6.exe",
+    "name": "A320_FAP_Setup_v4.6.exe"
   }
 }

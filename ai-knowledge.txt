@@ -13,13 +13,13 @@ CABIN CREW · CIDS · FAP
 FREE 14-DAY TRIAL
 A320 FAP Simulator
 A full replica of the A320 Flight Attendant Panel: cabin lighting, doors and slides, PRAM announcements, water/waste, lavatory smoke and evacuation signalling.
-v4.5 · Android tablet · Windows PCOPEN · DOWNLOAD →
+v4.6 · Android tablet · Windows PCOPEN · DOWNLOAD →
 (https://oiaero.com/fap/)
 PILOTS · MCDU · ND · WXR
 FREE 14-DAY TRIAL
 A320 MCDU Trainer
 Program the A320 MCDU, follow the flight on the Navigation Display and learn to read the weather radar, then fly the route.
-v2.4 · Android tablet or phone · Windows PCOPEN · DOWNLOAD →
+v2.5 · Android tablet or phone · Windows PCOPEN · DOWNLOAD →
 (https://oiaero.com/mcdu/)
 SEATBACK · FILMS · MUSIC · MOVING MAP
 FREE 14-DAY TRIAL
@@ -96,9 +96,9 @@ FeaturesTutorialManual (https://oiaero.com/A320_FAP_User_Manual.pdf)The PanelDow
 AIRBUS A320 · CIDS · FAP
 A320 FAP Simulator
 Train on a full replica of the Airbus A320 Flight Attendant Panel: cabin lighting, doors and slides, PRAM announcements, water/waste, lavatory smoke and evacuation signalling.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/v4.5.0/A320_FAP_v4.5.apk)DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/v4.5.0/A320_FAP_Setup_v4.5.exe)WATCH TUTORIAL
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/v4.6.0/A320_FAP_v4.6.apk)DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/v4.6.0/A320_FAP_Setup_v4.6.exe)WATCH TUTORIAL
 User Manual (PDF) — every function explained (https://oiaero.com/A320_FAP_User_Manual.pdf)
-v4.5 · Android 7.0+ tablet · Windows 10 / 11 PC (64-bit)
+v4.6 · Android 7.0+ tablet · Windows 10 / 11 PC (64-bit)
 Offline Ready
 Activate once online, then everything runs on the tablet, even with no internet in the classroom.
 Authentic A320 CIDS Logic
@@ -173,20 +173,20 @@ To activate, enter your license code (for example A320-k7Rm9Qx2), exactly as giv
 New tablet or PC? Ask your instructor or administrator to move the license, then enter the same code on the new device.
 Updates: the app checks for a new version when it starts, and ⚙ SETTINGS has Check for updates. Tap Update now: it downloads and opens the installer. Your license stays active.
 No code yet? Try the free demo with code A320-DEMO (no internet needed). The demo includes one lighting function (MAIN ON/OFF) and one audio function (boarding music); the other functions ask for a license code.
-Android APK · v4.5
+Android APK · v4.6
 DOWNLOAD
 Scan to install on your tablet
 1Scan the QR code with the tablet camera, or tap Download APK.
 2Allow "Install unknown apps" for your browser when Android asks.
 3Open the app (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. Hold the tablet in landscape.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/v4.5.0/A320_FAP_v4.5.apk)
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/v4.6.0/A320_FAP_v4.6.apk)
 WINDOWS
 Install on a Windows PC
 1Download the Setup and open it.
 2If Windows shows "Windows protected your PC", click More info, then Run anyway.
 3Follow the Setup (Next, accept the notice, Install). A desktop shortcut is created.
 4Open A320 FAP Simulator (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial.
-DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/v4.5.0/A320_FAP_Setup_v4.5.exe)Setup · v4.5 · Windows 10 / 11, 64-bit
+DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/v4.6.0/A320_FAP_Setup_v4.6.exe)Setup · v4.6 · Windows 10 / 11, 64-bit
 IMPORTANT NOTICE & DISCLAIMER
 This software (A320 FAP Simulator) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
 1.NOT AN OFFICIALLY CERTIFIED FTD: This application is a classroom supplement and is NOT certified by Airbus, FAA, EASA, CAAP, or any civil aviation authority for official type-rating or flight training credits.
@@ -204,8 +204,8 @@ FeaturesTutorialMCDU pagesDownloadNotice
 AIRBUS A320 · MCDU · ND · WXR
 A320 MCDU Trainer
 Program the A320 MCDU, watch the flight on the Navigation Display and learn to read the weather radar. Then fly the route and see the waypoints sequence.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.4/A320_MCDU_Trainer_v2.4.apk)DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.4/A320_MCDU_Trainer_Setup_v2.4.exe)WATCH TUTORIAL
-v2.4 · Android 7.0+ tablet or phone · Windows 10 / 11 PC (64-bit)
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.5/A320_MCDU_Trainer_v2.5.apk)DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.5/A320_MCDU_Trainer_Setup_v2.5.exe)WATCH TUTORIAL
+v2.5 · Android 7.0+ tablet or phone · Windows 10 / 11 PC (64-bit)
 Cold & dark to shutdown
 Overhead panel with BAT 1 / 2, EXT PWR, APU MASTER SW, START and BLEED, the three ADIRS selectors with ON BATT and ALIGN lights, and the engine MODE and MASTER switches. Align the IRS on IRS INIT, start the engines, fly, then shut down.
 Departure & arrival
@@ -274,20 +274,20 @@ Free 14-day trial: the first time the app opens with an internet connection, a f
 To activate, enter your license code (for example MCDU-k7Rm9Qx2), exactly as given: capital and small letters matter. Activation needs an internet connection once. Each code works on one device only. A320 FAP codes do not work in this app. Ask your instructor for a code.
 New device? On the old one tap ⚙ Settings, then Deactivate & Transfer License, then enter the same code on the new one.
 No code yet? Try the free demo with code MCDU-DEMO (no internet needed): the INIT and F-PLN pages and the Navigation Display.
-Android APK · v2.4
+Android APK · v2.5
 DOWNLOAD
 Scan to install on your device
 1Scan the QR code with the tablet or phone camera, or tap Download APK.
 2Allow "Install unknown apps" for your browser when Android asks.
 3Open the app (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. Hold the device in landscape.
-DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.4/A320_MCDU_Trainer_v2.4.apk)
+DOWNLOAD APK (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.5/A320_MCDU_Trainer_v2.5.apk)
 WINDOWS
 Install on a Windows PC
 1Download the Setup and open it.
 2If Windows shows "Windows protected your PC", click More info, then Run anyway.
 3Follow the Setup (Next, accept the notice, Install). A desktop shortcut is created.
 4Open A320 MCDU Trainer (internet needed once): your free 14-day trial starts. Enter a license code anytime to keep it after the trial. On a PC you can type on the MCDU with the computer keyboard.
-DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.4/A320_MCDU_Trainer_Setup_v2.4.exe)Setup · v2.4 · Windows 10 / 11, 64-bit
+DOWNLOAD FOR WINDOWS (https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.5/A320_MCDU_Trainer_Setup_v2.5.exe)Setup · v2.5 · Windows 10 / 11, 64-bit
 IMPORTANT NOTICE & DISCLAIMER
 This software (A320 MCDU Trainer) is developed by Overdrive Interactive for academic, familiarization, and educational training purposes only.
 1.NOT AN OFFICIALLY CERTIFIED FTD: This application is a classroom supplement and is NOT certified by Airbus, FAA, EASA, CAAP, or any civil aviation authority for official type-rating or flight training credits.
