@@ -1,15 +1,16 @@
 {
-  "version": "2.9",
+  "version": "3.0",
   "notes": [
-    "Cockpit printer: after PRINT*, a big sheet of paper slides out of the slot beside the MCDU with the report printed on it",
-    "Tap the paper to read it; CLOSE takes the paper out of the printer"
+    "EXERCISES: guided exercises (INIT A/B, PERF, departure and arrival, full flight, holding) checked step by step, with hints and a score",
+    "MAINTENANCE troubleshooting: find the logbook fault in the CFDS, pick the ATA chapter and the LRU, replace it and run the system TEST",
+    "CFDS SYSTEM REPORT / TEST: LRU pages and TEST for 9 systems"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.9/A320_MCDU_Trainer_v2.9.apk",
-    "name": "A320_MCDU_Trainer_v2.9.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.0/A320_MCDU_Trainer_v3.0.apk",
+    "name": "A320_MCDU_Trainer_v3.0.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.9/A320_MCDU_Trainer_Setup_v2.9.exe",
-    "name": "A320_MCDU_Trainer_Setup_v2.9.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.0/A320_MCDU_Trainer_Setup_v3.0.exe",
+    "name": "A320_MCDU_Trainer_Setup_v3.0.exe"
   }
 }
