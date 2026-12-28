@@ -1,0 +1,17 @@
+{
+  "version": "2.6",
+  "notes": [
+    "16 new system faults: ice, landing gear, brakes, hydraulic, electrical, bleed, APU, cargo door",
+    "ECAM report and a cockpit printer beside the MCDU (PRINT*, tap the paper to read)",
+    "School: the instructor can set the faults and turn the quiz on for every classroom PC and tablet",
+    "Updates now install from inside the app"
+  ],
+  "android": {
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.6/A320_MCDU_Trainer_v2.6.apk",
+    "name": "A320_MCDU_Trainer_v2.6.apk"
+  },
+  "windows": {
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.6/A320_MCDU_Trainer_Setup_v2.6.exe",
+    "name": "A320_MCDU_Trainer_Setup_v2.6.exe"
+  }
+}

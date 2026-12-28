@@ -1,16 +1,15 @@
 {
-  "version": "4.6",
+  "version": "4.7",
   "notes": [
-    "School quiz: TAKE QUIZ appears when your instructor turns QUIZ MODE on",
-    "Activate a student phone from oiaero.com/r (no code to type)",
-    "Better reading of the student ID card"
+    "School quiz: when your instructor turns QUIZ MODE on, school PCs and tablets show the Student ID screen",
+    "Type your Student ID number, check your name, answer; the next student goes after DONE"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.6.0/A320_FAP_v4.6.apk",
-    "name": "A320_FAP_v4.6.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.7.0/A320_FAP_v4.7.apk",
+    "name": "A320_FAP_v4.7.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.6.0/A320_FAP_Setup_v4.6.exe",
-    "name": "A320_FAP_Setup_v4.6.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.7.0/A320_FAP_Setup_v4.7.exe",
+    "name": "A320_FAP_Setup_v4.7.exe"
   }
 }
