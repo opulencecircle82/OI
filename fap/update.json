@@ -1,15 +1,16 @@
 {
-  "version": "4.7",
+  "version": "4.8",
   "notes": [
-    "School quiz: when your instructor turns QUIZ MODE on, school PCs and tablets show the Student ID screen",
-    "Type your Student ID number, check your name, answer; the next student goes after DONE"
+    "School exam: when your instructor turns EXAM on, classroom PCs and tablets show SCHOOL EXAM with a clock",
+    "One try per student; it is handed in by itself when the time is up",
+    "You see your score and PASSED / FAILED; your result goes to your instructor"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.7.0/A320_FAP_v4.7.apk",
-    "name": "A320_FAP_v4.7.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.8.0/A320_FAP_v4.8.apk",
+    "name": "A320_FAP_v4.8.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.7.0/A320_FAP_Setup_v4.7.exe",
-    "name": "A320_FAP_Setup_v4.7.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/v4.8.0/A320_FAP_Setup_v4.8.exe",
+    "name": "A320_FAP_Setup_v4.8.exe"
   }
 }
