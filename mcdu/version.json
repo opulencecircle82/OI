@@ -1,16 +1,15 @@
 {
-  "version": "2.7",
+  "version": "2.8",
   "notes": [
-    "School exam: when your instructor turns EXAM on, classroom PCs and tablets show SCHOOL EXAM with a clock",
-    "One try per student; it is handed in by itself when the time is up",
-    "You see your score and PASSED / FAILED; your result goes to your instructor"
+    "Cockpit printer moved to a tall paper slot on the lower right side of the MCDU",
+    "When something is printed, the paper sticks out of the slot; tap it to read the printout"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.7/A320_MCDU_Trainer_v2.7.apk",
-    "name": "A320_MCDU_Trainer_v2.7.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.8/A320_MCDU_Trainer_v2.8.apk",
+    "name": "A320_MCDU_Trainer_v2.8.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.7/A320_MCDU_Trainer_Setup_v2.7.exe",
-    "name": "A320_MCDU_Trainer_Setup_v2.7.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v2.8/A320_MCDU_Trainer_Setup_v2.8.exe",
+    "name": "A320_MCDU_Trainer_Setup_v2.8.exe"
   }
 }
