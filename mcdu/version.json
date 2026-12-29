@@ -1,16 +1,16 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "notes": [
-    "School PCs and tablets: the student types their Student ID before each guided exercise; the score goes to the school portal (PROGRESS)",
-    "No internet: the score is kept on the device and sent later",
-    "EXERCISES, MAINTENANCE troubleshooting and CFDS SYSTEM REPORT / TEST from 3.0"
+    "Guided exercises show their school year: 1st year, 2nd year or 3rd year",
+    "On school devices a student starts the exercises for their year and below (the instructor sets the year in the portal STUDENTS tab; no year set = all open)",
+    "Scores to the school portal (PROGRESS) from 3.1"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.1/A320_MCDU_Trainer_v3.1.apk",
-    "name": "A320_MCDU_Trainer_v3.1.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.2/A320_MCDU_Trainer_v3.2.apk",
+    "name": "A320_MCDU_Trainer_v3.2.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.1/A320_MCDU_Trainer_Setup_v3.1.exe",
-    "name": "A320_MCDU_Trainer_Setup_v3.1.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.2/A320_MCDU_Trainer_Setup_v3.2.exe",
+    "name": "A320_MCDU_Trainer_Setup_v3.2.exe"
   }
 }
