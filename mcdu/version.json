@@ -1,16 +1,16 @@
 {
-  "version": "3.2",
+  "version": "3.3",
   "notes": [
-    "Guided exercises show their school year: 1st year, 2nd year or 3rd year",
-    "On school devices a student starts the exercises for their year and below (the instructor sets the year in the portal STUDENTS tab; no year set = all open)",
+    "Three new 3rd-year exercises: runway change in flight, go-around and second approach, diversion to the alternate",
+    "Exercises by school year from 3.2 (the instructor sets the year in the portal STUDENTS tab; no year set = all open)",
     "Scores to the school portal (PROGRESS) from 3.1"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.2/A320_MCDU_Trainer_v3.2.apk",
-    "name": "A320_MCDU_Trainer_v3.2.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.3/A320_MCDU_Trainer_v3.3.apk",
+    "name": "A320_MCDU_Trainer_v3.3.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.2/A320_MCDU_Trainer_Setup_v3.2.exe",
-    "name": "A320_MCDU_Trainer_Setup_v3.2.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.3/A320_MCDU_Trainer_Setup_v3.3.exe",
+    "name": "A320_MCDU_Trainer_Setup_v3.3.exe"
   }
 }
