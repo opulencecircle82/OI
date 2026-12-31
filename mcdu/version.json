@@ -1,16 +1,16 @@
 {
-  "version": "3.4",
+  "version": "3.5",
   "notes": [
-    "CLASS SCENARIO: the instructor sets one flight for the class in the school portal (SCENARIO tab); it shows first in EXERCISES on the school PCs and tablets",
-    "Route, weights, cruise level, start (cold & dark, INIT entered or ready for take-off) and one event: system fault, runway change, go-around or diversion",
-    "3rd-year exercises from 3.3: runway change, go-around, diversion"
+    "5 new exercises for 2nd year: MCDU tour, scratchpad and messages, DATA pages, IRS alignment, reading the F-PLN",
+    "IRS, INIT A, INIT B and F-PLN exercises give every student a different flight; TRY AGAIN gives a new one",
+    "School portal: each student gets a SEMESTER (2nd year 1st sem to 3rd year 2nd sem) that opens the exercises for it; the teacher module PDF is on oiaero.com/mcdu"
   ],
   "android": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.4/A320_MCDU_Trainer_v3.4.apk",
-    "name": "A320_MCDU_Trainer_v3.4.apk"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.5/A320_MCDU_Trainer_v3.5.apk",
+    "name": "A320_MCDU_Trainer_v3.5.apk"
   },
   "windows": {
-    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.4/A320_MCDU_Trainer_Setup_v3.4.exe",
-    "name": "A320_MCDU_Trainer_Setup_v3.4.exe"
+    "url": "https://github.com/opulencecircle82/OI/releases/download/mcdu-v3.5/A320_MCDU_Trainer_Setup_v3.5.exe",
+    "name": "A320_MCDU_Trainer_Setup_v3.5.exe"
   }
 }
